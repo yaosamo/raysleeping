@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+.gradle/
+build/
+local.properties
+*.iml
+captures/
+app/build/
+/rain.mp3
+/ocean.mp3

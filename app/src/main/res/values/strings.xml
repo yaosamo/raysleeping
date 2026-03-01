@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Noise</string>
+    <string name="notification_channel_name">Noise Playback</string>
+    <string name="notification_title">Noise is playing</string>
+    <string name="notification_body">Rain and ocean noise will keep morphing until stopped.</string>
+    <string name="rewind_action">Rewind</string>
+    <string name="stop_action">Stop</string>
+</resources>
